@@ -44,3 +44,7 @@ This codebase is inspired by
   Eth: 0x7F57f6ad25c501deb2fcaCA863264F593efe31d8
   
   Flux: t1U3ubvVNhCHFkzGYZV52huyE4a1MGh3ymE
+
+- 🌐 All my projects & links: https://byackee.github.io/
+- ☕ Buy me a coffee: https://buymeacoffee.com/byackee
+- 💎 Crypto (EVM — ETH, Base, Polygon, Arbitrum, BNB): `0x7f57f6ad25c501deb2fcaca863264f593efe31d8`
